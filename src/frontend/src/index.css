@@ -1,0 +1,149 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --font-display: "Fraunces";
+    --font-body: "DM Sans";
+    --font-mono: "Geist Mono";
+    --radius: 0.625rem;
+
+    /* Bottle green + blue palette */
+    --background: 0.97 0.01 155;
+    --foreground: 0.15 0.02 155;
+    --card: 0.97 0.01 155;
+    --card-foreground: 0.15 0.02 155;
+    --popover: 0.97 0.01 155;
+    --popover-foreground: 0.15 0.02 155;
+
+    /* Primary: bottle green */
+    --primary: 0.42 0.13 155;
+    --primary-foreground: 0.97 0.01 155;
+
+    /* Secondary: cobalt blue */
+    --secondary: 0.5 0.18 250;
+    --secondary-foreground: 0.97 0.01 250;
+    --muted: 0.93 0.02 155;
+    --muted-foreground: 0.48 0.02 155;
+
+    /* Accent: bottle green */
+    --accent: 0.42 0.13 155;
+    --accent-foreground: 0.97 0.01 155;
+
+    --destructive: 0.55 0.22 25;
+    --destructive-foreground: 0.98 0 0;
+
+    --border: 0.88 0.02 155;
+    --input: 0.88 0.02 155;
+    --ring: 0.42 0.13 155;
+
+    --chart-1: 0.42 0.13 155;
+    --chart-2: 0.5 0.18 250;
+    --chart-3: 0.6 0.14 200;
+    --chart-4: 0.55 0.1 170;
+    --chart-5: 0.45 0.15 230;
+
+    --sidebar: 0.97 0.01 155;
+    --sidebar-foreground: 0.15 0.02 155;
+    --sidebar-primary: 0.42 0.13 155;
+    --sidebar-primary-foreground: 0.97 0.01 155;
+    --sidebar-accent: 0.93 0.02 155;
+    --sidebar-accent-foreground: 0.3 0.02 155;
+    --sidebar-border: 0.88 0.02 155;
+    --sidebar-ring: 0.42 0.13 155;
+  }
+
+  .dark {
+    --background: 0.12 0.02 155;
+    --foreground: 0.92 0.01 155;
+    --card: 0.14 0.02 155;
+    --card-foreground: 0.92 0.01 155;
+    --popover: 0.16 0.02 155;
+    --popover-foreground: 0.92 0.01 155;
+
+    /* Primary: lighter bottle green for dark bg */
+    --primary: 0.58 0.13 155;
+    --primary-foreground: 0.12 0.02 155;
+
+    /* Secondary: blue (darker for dark mode) */
+    --secondary: 0.35 0.12 250;
+    --secondary-foreground: 0.85 0.01 250;
+    --muted: 0.2 0.02 155;
+    --muted-foreground: 0.6 0.02 155;
+
+    --accent: 0.58 0.13 155;
+    --accent-foreground: 0.12 0.02 155;
+
+    --destructive: 0.65 0.19 22;
+    --destructive-foreground: 0.15 0.01 155;
+
+    --border: 0.22 0.03 155;
+    --input: 0.22 0.03 155;
+    --ring: 0.58 0.13 155;
+
+    --chart-1: 0.58 0.13 155;
+    --chart-2: 0.5 0.18 250;
+    --chart-3: 0.65 0.12 200;
+    --chart-4: 0.55 0.1 170;
+    --chart-5: 0.48 0.16 230;
+
+    --sidebar: 0.14 0.02 155;
+    --sidebar-foreground: 0.92 0.01 155;
+    --sidebar-primary: 0.58 0.13 155;
+    --sidebar-primary-foreground: 0.12 0.02 155;
+    --sidebar-accent: 0.2 0.02 155;
+    --sidebar-accent-foreground: 0.8 0.01 155;
+    --sidebar-border: 0.22 0.03 155;
+    --sidebar-ring: 0.58 0.13 155;
+  }
+
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground font-body antialiased;
+  }
+}
+
+@font-face {
+  font-family: "Fraunces";
+  src: url("/assets/fonts/Fraunces.woff2") format("woff2");
+  font-weight: 400 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "DM Sans";
+  src: url("/assets/fonts/DMSans.woff2") format("woff2");
+  font-weight: 400 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Geist Mono";
+  src: url("/assets/fonts/GeistMono.woff2") format("woff2");
+  font-weight: 400 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@layer utilities {
+  .transition-smooth {
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  .shadow-subtle {
+    box-shadow: 0 2px 8px oklch(0 0 0 / 0.05);
+  }
+
+  .shadow-elevated {
+    box-shadow: 0 8px 16px oklch(0 0 0 / 0.08);
+  }
+
+  .hover-lift {
+    @apply transition-smooth hover:shadow-elevated hover:-translate-y-1;
+  }
+}

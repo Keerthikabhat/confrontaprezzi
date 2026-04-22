@@ -1,0 +1,21 @@
+{
+  "overview": "A modern Product Discovery & Affiliate Comparison Platform with Italian minimalist design. Users can discover products, compare prices across retailers, and click through to partner sites — all within an elegant, editorial-style interface.",
+  "features": [
+    "Homepage with hero search and featured categories",
+    "Product listing with grid layout and sidebar filters",
+    "Product detail page with multi-retailer price comparison",
+    "Side-by-side product comparison table",
+    "Global search with autocomplete suggestions",
+    "Admin dashboard with analytics and product management"
+  ],
+  "category": "ecommerce",
+  "tags": [
+    "product-comparison",
+    "affiliate",
+    "italian-design",
+    "minimalist",
+    "ecommerce",
+    "shopping"
+  ],
+  "last_updated": "2026-04-12T16:41:33.172Z"
+}
